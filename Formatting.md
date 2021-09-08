@@ -15,47 +15,38 @@ Limit your lines to 80 characters. Yes, screens have gotten much bigger over the
 Use single quotes, unless you are writing JSON. This helps you separate your objects’ strings from normal strings.
 
 Right:
-<pre>
-<code>
+```
 var foo = ‘bar’;
-</code>
-</pre>
+```
 
 Wrong:
-<pre>
-<code>
+```
 var foo = “bar”;
-</pre>
-</code>
+```
 
 ### Opening braces go on the same line
 
 Your opening braces go on the same line as the statement.
 
 Right:
-<pre>
-<code>
+```
 if (true) {
   console.log(‘winning’);
 }
-</code>
-</pre>
+```
 
 Wrong:
-<pre>
-<code>
+```
 if (true)
 {
   console.log(‘losing’);
 }
-</code>
-</pre>
+```
 
 Also, notice the use of white space before and after the condition statement. What if you want to write ‘else’ or ‘else if’ along with your ‘if’…
 
 Right:
-<pre>
-<code>
+```
 if (true) {
   console.log(‘winning’);
 } else if (false) {
@@ -63,12 +54,10 @@ if (true) {
 } else {
   console.log(‘finally’);
 }
-</code>
-</pre>
+```
 
 Wrong:
-<pre>
-<code>
+```
 if (true)
 {
   console.log(‘losing’);
@@ -81,28 +70,23 @@ else
 {
   console.log(‘not good’);
 }
-</code>
-</pre>
+```
 
 ### Declare one variable per var statement
 
 Declare one variable per var statement, it makes it easier to re-order the lines.
 
 Right:
-<pre>
-<code>
+```
 var keys = [‘foo’, ‘bar’];
 var values = [23, 42];
 var object = {};
-</code>
-</pre>
+```
 
 Wrong:
-<pre>
-<code>
+```
 var keys = [‘foo’, ‘bar’],
 values = [23, 42],
 object = {},
 key;
-</code>
-</pre>
+```
