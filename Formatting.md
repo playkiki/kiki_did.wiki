@@ -1,4 +1,4 @@
-## Formatting
+# Formatting
 
 ### 2 spaces for indentation
 
@@ -17,106 +17,94 @@ Limit your lines to 80 characters. Yes, screens have gotten much bigger over the
 Use single quotes, unless you are writing JSON. This helps you separate your objects’ strings from normal strings.
 
 Right:
-
-`var foo = ‘bar’;`
+<pre>
+<code>
+var foo = ‘bar’;
+</code>
+</pre>
 
 Wrong:
-
-`var foo = “bar”;`
+<pre>
+<code>
+var foo = “bar”;
+</pre>
+</code>
 
 ### Opening braces go on the same line
 
 Your opening braces go on the same line as the statement.
 
 Right:
-
-`if (true) {
-    console.log(‘winning’);
-}`
+<pre>
+<code>
+if (true) {
+  console.log(‘winning’);
+}
+</code>
+</pre>
 
 Wrong:
-
-`
-if (true) 
-
+<pre>
+<code>
+if (true)
 {
-
-    console.log(‘losing’);
-
+  console.log(‘losing’);
 }
-`
+</code>
+</pre>
 
 Also, notice the use of white space before and after the condition statement. What if you want to write ‘else’ or ‘else if’ along with your ‘if’…
 
 Right:
-
-`
+<pre>
+<code>
 if (true) {
-
-    console.log(‘winning’);
-
+  console.log(‘winning’);
 } else if (false) {
-
-    console.log(‘this is good’);
-
+  console.log(‘this is good’);
 } else {
-
-    console.log(‘finally’);
-
+  console.log(‘finally’);
 }
-`
+</code>
+</pre>
 
 Wrong:
-
-`
-
+<pre>
+<code>
 if (true)
-
 {
-
-    console.log(‘losing’);
-
+  console.log(‘losing’);
 }
-
 else if (false)
-
 {
-
-    console.log(‘this is bad’);
-
+  console.log(‘this is bad’);
 }
-
 else
-
 {
-
-    console.log(‘not good’);
-
+  console.log(‘not good’);
 }
-`
+</code>
+</pre>
 
 ### Declare one variable per var statement
 
 Declare one variable per var statement, it makes it easier to re-order the lines.
 
 Right:
-
-`
+<pre>
+<code>
 var keys = [‘foo’, ‘bar’];
-
 var values = [23, 42];
-
 var object = {};
-`
+</code>
+</pre>
 
 Wrong:
-
-`
+<pre>
+<code>
 var keys = [‘foo’, ‘bar’],
-
 values = [23, 42],
-
 object = {},
-
 key;
-`
+</code>
+</pre>
