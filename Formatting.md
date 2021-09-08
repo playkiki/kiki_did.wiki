@@ -1,5 +1,3 @@
-# Formatting
-
 ### 2 spaces for indentation
 
 Use 2 spaces for indenting your code and swear an oath to never mix tabs and spaces
